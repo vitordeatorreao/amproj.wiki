@@ -67,8 +67,7 @@ $ git commit -m "Fixes test test_something.py:test_somecode"
 When you have finished your change or feature and **all** the tests are passing, it's time to push the codes to Github. But first, it is a good idea to rebase all those commits you made during the development, reword them, squash them, etc. to make sure you push as fewer commits as possible and keep the repository history clean, so we have an easier time in the future in case we need to track some change or commit.
 
 ```sh
-$ git 
-rebase -i # make your local history cleaner before pushing the changes
+$ git rebase -i # make your local history cleaner before pushing the changes
 ```
 
 After you have rebased your local branch, it is a good idea to check the tests again. When everything is tidy:
