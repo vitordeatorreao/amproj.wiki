@@ -1,5 +1,3 @@
-# Collaborating with the project
-
 If you intend to collaborate with the project, this page has a recommended workflow for you. Please read it carefully in case you are not sure how to contribute.
 
 ## Recommended Workflow
